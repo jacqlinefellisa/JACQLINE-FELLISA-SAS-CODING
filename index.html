@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheese Cake - Aesthetic Online Bake Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Jost:wght=300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Cheese Cake</h1>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-shopping-bag" id="cart-icon"></i>
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </div>
+        </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="animate-slow-fade">Baked with Love, Styled for Joy</h2>
+                <p class="animate-slow-fade delay-300">Minimalist design meets maximum flavor. Discover our aesthetic collection.</p>
+                <a href="#menu" class="btn btn-primary animate-slow-fade delay-600">Explore Collection</a>
+            </div>
+            <div class="hero-image-overlay"></div>
+            <img src="https://images.unsplash.com/photo-1579781403264-1594916a2ef6?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Minimalist Cheesecake with Flowers" class="hero-bg-image">
+        </section>
+
+        <section id="menu" class="menu-section container">
+            <h2 class="section-title animate-pop-up">Our Soft Serve Flavors</h2>
+            <div class="menu-grid">
+                <div class="menu-item animate-pop-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1621379435456-9ac73d6dbafc?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Strawberry Cheesecake">
+                    <h3>Strawberry Dream</h3>
+                    <p>Subtly sweet, naturally pink, finished with fresh rose petals.</p>
+                    <span class="price">$45.00</span>
+                    <button class="btn btn-secondary" onclick="addToCart('Strawberry Dream', 45.00)">Add to Basket</button>
+                </div>
+
+                <div class="menu-item animate-pop-up delay-200">
+                    <img src="https://images.unsplash.com/photo-1542385152-87c2f0f4eb76?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Classic Cheesecake">
+                    <h3>Lavender Honey</h3>
+                    <p>A calming blend of French lavender and organic honey.</p>
+                    <span class="price">$48.00</span>
+                    <button class="btn btn-secondary" onclick="addToCart('Lavender Honey', 48.00)">Add to Basket</button>
+                </div>
+
+                <div class="menu-item animate-pop-up delay-300">
+                    <img src="https://images.unsplash.com/photo-1628173426573-f11a43a89366?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Matcha Cheesecake">
+                    <h3>Matcha Cloud</h3>
+                    <p>Earthy, delicate matcha with a light, airy cream cheese.</p>
+                    <span class="price">$46.50</span>
+                    <button class="btn btn-secondary" onclick="addToCart('Matcha Cloud', 46.50)">Add to Basket</button>
+                </div>
+            </div>
+            <div class="full-menu-link">
+                 <a href="#menu" class="btn btn-primary">See All Delicacies</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title animate-pop-up">Our Philosophy</h2>
+                <div class="about-content">
+                    <div class="about-text animate-slow-fade">
+                        <p>**Cheese Cake** is where simplicity meets elegance. We believe that true luxury lies in the quality of ingredients and the beauty of minimalist design. Our cakes are a peaceful moment of indulgence.</p>
+                        <p>We source ingredients sustainably and hand-craft each cake to be a piece of edible art. <i class="fas fa-heart"></i></p>
+                    </div>
+                    <div class="about-image animate-pop-up">
+                        <img src="https://images.unsplash.com/photo-1579781832961-4191a32a688a?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Minimalist Dessert Styling">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section container">
+            <h2 class="section-title animate-pop-up">Say Hello</h2>
+            <form class="contact-form animate-slow-fade">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cheese Cake. Aesthetic Sweets.</p>
+        </div>
+    </footer>
+
+    <a href="#menu" class="mobile-buy-btn" id="mobile-buy-btn">
+        <i class="fas fa-arrow-right"></i> Shop Now
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
